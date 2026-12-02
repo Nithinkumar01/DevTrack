@@ -233,3 +233,11 @@ Suggested screenshots:
 4. POST API request and response.
 5. Database records.
 6. Django Admin dashboard.
+
+
+
+![alt text](image.png)
+
+
+
+![alt text](image-1.png)
