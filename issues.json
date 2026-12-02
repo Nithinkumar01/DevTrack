@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Login button not working",
+    "description": "Login button is not responding on mobile",
+    "status": "open",
+    "priority": "critical",
+    "reporter_id": 1,
+    "created_at": "2026-12-02 23:16:49.778499"
+  },
+  {
+    "id": 2,
+    "title": "UI alignment issue",
+    "description": "Button alignment is incorrect",
+    "status": "open",
+    "priority": "low",
+    "reporter_id": 1,
+    "created_at": "2026-12-02 23:17:35.324187"
+  },
+  {
+    "id": 3,
+    "title": "API response delay",
+    "description": "API takes 5 seconds to respond",
+    "status": "in_progress",
+    "priority": "medium",
+    "reporter_id": 1,
+    "created_at": "2026-12-02 23:18:22.528975"
+  }
+]
